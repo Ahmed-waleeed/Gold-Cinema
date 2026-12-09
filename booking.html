@@ -1,0 +1,248 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Gold Cinema | Booking</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<!-- Navigation Bar -->
+<header class="navbar">
+
+    <a href="index.html" class="logo">
+        Gold <span>Cinema</span>
+    </a>
+
+    <nav>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="movies.html">Movies</a></li>
+            <li><a href="kids.html">Kids</a></li>
+            <li><a href="coming-soon.html">Coming Soon</a></li>
+            <li><a href="showtimes.html">Showtimes</a></li>
+            <li><a href="booking.html">Booking</a></li>
+            <li><a href="tickets.html">Tickets</a></li>
+            <li><a href="halls.html">Halls</a></li>
+            <li><a href="food.html">Food & Drinks</a></li>
+            <li><a href="membership.html">Membership</a></li>
+            <li><a href="offers.html">Offers</a></li>
+        </ul>
+    </nav>
+<button id="themeBtn" class="theme-btn">Light Theme</button>
+</header>
+
+
+    <!-- BOOKING SECTION -->
+    <main>
+
+        <section class="booking-section">
+
+            <div class="section-title">
+                <p>RESERVE YOUR SEAT</p>
+                <h2>Book Your Movie Ticket</h2>
+            </div>
+
+            <div class="booking-container">
+
+                <form id="bookingForm">
+
+                    <label for="movie">Select Movie</label>
+                    
+<select id="movie" required>
+   <option value="">Select a Movie</option>
+<option value="Dune">Dune</option>
+<option value="Avengers: Endgame">Avengers: Endgame</option>
+<option value="Interstellar">Interstellar</option>
+<option value="Spider-Man: No Way Home">Spider-Man: No Way Home</option>
+<option value="The Batman">The Batman</option>
+<option value="Kung Fu Panda 4">Kung Fu Panda 4</option>
+<option value="John Wick: Chapter 4">John Wick: Chapter 4</option>
+<option value="The Conjuring: Last Rites">The Conjuring: Last Rites</option>
+<option value="Final Destination Bloodlines">Final Destination Bloodlines</option>
+<option value="Gladiator II">Gladiator II</option>
+<option value="Toy Story">Toy Story</option>
+<option value="Frozen">Frozen</option>
+<option value="Minions">Minions</option>
+<option value="Finding Nemo">Finding Nemo</option>
+<option value="Inside Out">Inside Out</option>
+</select>
+<label for="hall">Select Hall</label>
+<select id="hall" required>
+    <option value="">Choose a Hall</option>
+    <option value="Standard Hall" data-price="120">Standard Hall - 120 EGP</option>
+    <option value="VIP Hall" data-price="180">VIP Hall - 180 EGP</option>
+    <option value="IMAX Hall" data-price="250">IMAX Hall - 250 EGP</option>
+</select>
+<label for="date">Select Date</label>
+
+<select id="date" required>
+    <option value="">Choose a Date</option>
+</select>
+
+                   
+<label for="time">Select Showtime</label>
+<select id="time" required>
+    <option value="">Choose a time</option>
+    <option value="10:00 AM">10:00 AM</option>
+    <option value="11:00 AM">11:00 AM</option>
+    <option value="12:00 PM">12:00 PM</option>
+    <option value="12:30 PM">12:30 PM</option>
+    <option value="01:00 PM">01:00 PM</option>
+    <option value="01:30 PM">01:30 PM</option>
+    <option value="02:00 PM">02:00 PM</option>
+    <option value="03:00 PM">03:00 PM</option>
+    <option value="03:30 PM">03:30 PM</option>
+    <option value="04:00 PM">04:00 PM</option>
+    <option value="04:30 PM">04:30 PM</option>
+    <option value="05:30 PM">05:30 PM</option>
+    <option value="06:00 PM">06:00 PM</option>
+    <option value="07:00 PM">07:00 PM</option>
+    <option value="07:30 PM">07:30 PM</option>
+    <option value="08:00 PM">08:00 PM</option>
+    <option value="09:00 PM">09:00 PM</option>
+    <option value="09:30 PM">09:30 PM</option>
+</select>
+
+
+                    <label for="tickets">Number of Tickets</label>
+                    <input type="number" id="tickets" min="1" max="10" value="1" required>
+                    <!-- SEAT SELECTION -->
+<div class="seats-section">
+
+    <h3>Select Your Seats</h3>
+
+    <div class="screen">
+        SCREEN
+    </div>
+<div class="seat-legend">
+
+    <div>
+        <span class="legend-seat available"></span>
+        <p>Available</p>
+    </div>
+
+    <div>
+        <span class="legend-seat selected-legend"></span>
+        <p>Selected</p>
+    </div>
+
+    <div>
+        <span class="legend-seat booked-legend"></span>
+        <p>Booked</p>
+    </div>
+
+</div>
+   <div class="seats-container">
+
+    <div class="seat-row">
+        <span class="row-letter">A</span>
+        <button type="button" class="seat">A1</button>
+        <button type="button" class="seat">A2</button>
+        <button type="button" class="seat">A3</button>
+        <button type="button" class="seat">A4</button>
+
+        <span class="aisle"></span>
+
+        <button type="button" class="seat">A5</button>
+        <button type="button" class="seat">A6</button>
+        <button type="button" class="seat">A7</button>
+        <button type="button" class="seat">A8</button>
+    </div>
+
+    <div class="seat-row">
+        <span class="row-letter">B</span>
+        <button type="button" class="seat">B1</button>
+        <button type="button" class="seat">B2</button>
+        <button type="button" class="seat">B3</button>
+        <button type="button" class="seat">B4</button>
+
+        <span class="aisle"></span>
+
+        <button type="button" class="seat">B5</button>
+        <button type="button" class="seat">B6</button>
+        <button type="button" class="seat">B7</button>
+        <button type="button" class="seat">B8</button>
+    </div>
+
+    <div class="seat-row">
+        <span class="row-letter">C</span>
+        <button type="button" class="seat">C1</button>
+        <button type="button" class="seat">C2</button>
+        <button type="button" class="seat">C3</button>
+        <button type="button" class="seat">C4</button>
+
+        <span class="aisle"></span>
+
+        <button type="button" class="seat">C5</button>
+        <button type="button" class="seat">C6</button>
+        <button type="button" class="seat">C7</button>
+        <button type="button" class="seat">C8</button>
+    </div>
+
+    <div class="seat-row">
+        <span class="row-letter">D</span>
+        <button type="button" class="seat">D1</button>
+        <button type="button" class="seat">D2</button>
+        <button type="button" class="seat">D3</button>
+        <button type="button" class="seat">D4</button>
+
+        <span class="aisle"></span>
+
+        <button type="button" class="seat">D5</button>
+        <button type="button" class="seat">D6</button>
+        <button type="button" class="seat">D7</button>
+        <button type="button" class="seat">D8</button>
+    </div>
+
+</div>
+    <p>Selected Seats: <span id="selectedSeats">None</span></p>
+
+</div>
+<div class="price-box">
+    <p>Ticket Price: <span>120 EGP</span></p>
+    <h3>Total Price: <span id="totalPrice">120 EGP</span></h3>
+</div>
+                    <label for="customerName">Full Name</label>
+                    <input type="text" id="customerName" placeholder="Enter your name" required>
+
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" placeholder="Enter your email" required>
+
+                    <button type="submit" class="btn">
+                        Confirm Booking
+                    </button>
+
+                </form>
+<div id="confirmationMessage"></div>
+
+<div id="electronicTicket" class="electronic-ticket">
+    <h2>GOLD CINEMA</h2>
+    <h3>YOUR MOVIE TICKET</h3>
+
+    <div id="ticketDetails"></div>
+
+    <button type="button" id="printTicket" class="btn">
+        Print Ticket
+    </button>
+</div>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Copyright &copy; 2026 Gold Cinema. All Rights Reserved.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>

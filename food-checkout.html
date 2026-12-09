@@ -1,0 +1,144 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Checkout | Gold Cinema</title>
+
+    <style>
+        body {
+            background: #0b0b0b;
+            color: white;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 30px;
+        }
+
+        .checkout-box {
+            max-width: 600px;
+            margin: 40px auto;
+            padding: 30px;
+            background: #171717;
+            border: 1px solid #d4af37;
+            border-radius: 15px;
+        }
+
+        h1 {
+            color: #d4af37;
+            text-align: center;
+        }
+
+        input {
+            width: 100%;
+            padding: 12px;
+            margin: 10px 0;
+            box-sizing: border-box;
+            border-radius: 6px;
+        }
+
+        button {
+            width: 100%;
+            padding: 14px;
+            background: #d4af37;
+            border: none;
+            border-radius: 6px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="checkout-box">
+        <h1>Food Order Checkout</h1>
+
+        <div id="foodOrder">
+            Your order will appear here.
+        </div>
+
+        <h2 id="foodTotal">Total: EGP 0</h2>
+
+        <form id="foodForm">
+            <input type="text" id="customerName"
+                   placeholder="Your Name" required>
+
+            <input type="tel" id="customerPhone"
+                   placeholder="Phone Number" required>
+
+            <button type="submit">Confirm Food Order</button>
+        </form>
+
+        <p id="message"></p>
+    </div>
+<script>
+const order = JSON.parse(localStorage.getItem("goldCinemaFoodOrder")) || {};
+const menu = JSON.parse(localStorage.getItem("goldCinemaFoodMenu")) || [];
+
+const foodOrder = document.getElementById("foodOrder");
+const foodTotal = document.getElementById("foodTotal");
+
+let total = 0;
+
+if (Object.keys(order).length === 0) {
+    foodOrder.innerHTML = "<p>Your food order is empty.</p>";
+} else {
+    foodOrder.innerHTML = menu
+        .filter(item => order[item.id])
+        .map(item => {
+            const quantity = order[item.id];
+            const subtotal = item.price * quantity;
+            total += subtotal;
+
+            return `
+                <p>
+                    ${item.icon} ${item.name}
+                    × ${quantity}
+                    — EGP ${subtotal}
+                </p>
+            `;
+        }).join("");
+}
+
+foodTotal.textContent = "Total: EGP " + total;
+</script>
+<script>
+document.getElementById("foodForm").addEventListener("submit", function(e) {
+    e.preventDefault();
+
+    const customerName = document.getElementById("customerName").value;
+    const customerPhone = document.getElementById("customerPhone").value;
+
+    const order = JSON.parse(localStorage.getItem("goldCinemaFoodOrder")) || {};
+
+    if (Object.keys(order).length === 0) {
+        document.getElementById("message").textContent =
+            "Your food order is empty!";
+        return;
+    }
+
+    const orderNumber = Date.now().toString().slice(-8);
+
+    const foodOrderData = {
+        orderNumber: orderNumber,
+        customerName: customerName,
+        customerPhone: customerPhone,
+        items: order,
+        total: document.getElementById("foodTotal").textContent
+    };
+
+    localStorage.setItem(
+        "goldCinemaConfirmedFoodOrder",
+        JSON.stringify(foodOrderData)
+    );
+
+    document.getElementById("message").textContent =
+        "Your food order has been confirmed! Order Number: " + orderNumber;
+
+    localStorage.removeItem("goldCinemaFoodOrder");
+    localStorage.removeItem("goldCinemaFoodMenu");
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,270 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gold Cinema | Showtimes</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header class="navbar">
+        <a href="index.html" class="logo">
+            Gold <span>Cinema</span>
+        </a>
+
+        <nav>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="movies.html">Movies</a></li>
+                <li><a href="kids.html">Kids</a></li>
+                <li><a href="coming-soon.html">Coming Soon</a></li>
+                <li><a href="showtimes.html">Showtimes</a></li>
+                <li><a href="booking.html">Booking</a></li>
+                <li><a href="tickets.html">Tickets</a></li>
+                <li><a href="halls.html">Halls</a></li>
+                <li><a href="food.html">Food & Drinks</a></li>
+                <li><a href="membership.html">Membership</a></li>
+                <li><a href="offers.html">Offers</a></li>
+            </ul>
+        </nav>
+        <button id="themeBtn" class="theme-btn">Light Theme</button>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+
+        <section class="showtimes-section">
+
+            <div class="showtimes-heading">
+                <span>GOLD CINEMA EXPERIENCE</span>
+                <h1>Movie Showtimes</h1>
+                <p>Choose your favorite movie and enjoy the show!</p>
+            </div>
+
+            <!-- Date Filter -->
+            <div class="showtime-filter">
+
+                <div class="filter-icon">📅</div>
+
+                <h2>Find Your Showtime</h2>
+
+                <p>Select your preferred date to explore available sessions.</p>
+
+                <div class="date-input">
+
+                    <label for="showDate">
+                        Choose Date
+                        <span>(Optional)</span>
+                    </label>
+
+                    <select id="showDate">
+
+                        <option value="">All Available Dates</option>
+
+                        <option value="2026-12-08">
+                            Tuesday, December 8, 2026
+                        </option>
+
+                        <option value="2026-12-09">
+                            Wednesday, December 9, 2026
+                        </option>
+
+                        <option value="2026-12-10">
+                            Thursday, December 10, 2026
+                        </option>
+
+                        <option value="2026-12-11">
+                            Friday, December 11, 2026
+                        </option>
+
+                        <option value="2026-12-12">
+                            Saturday, December 12, 2026
+                        </option>
+
+                        <option value="2026-12-13">
+                            Sunday, December 13, 2026
+                        </option>
+
+                        <option value="2026-12-14">
+                            Monday, December 14, 2026
+                        </option>
+
+                    </select>
+
+                </div>
+
+            </div>
+
+            <!-- Movies Showtimes -->
+            
+<div class="showtimes-results">
+
+    <h2>Available Movies</h2>
+    <p>Choose a movie and select your preferred showtime.</p>
+
+    <div class="showtimes-container">
+
+        <!-- Movie 1 -->
+        <div class="showtime-card">
+            <img src="images/movie1.jpg" alt="Dune">
+            <div class="showtime-info">
+                <h3>Dune</h3>
+                <p>Sci-Fi</p>
+                <div class="session-times">
+                    <button type="button">12:00 PM</button>
+                    <button type="button">03:00 PM</button>
+                    <button type="button">07:00 PM</button>
+                </div>
+                <a href="booking.html" class="btn">Book Now</a>
+            </div>
+        </div>
+
+        <!-- Movie 2 -->
+        <div class="showtime-card">
+            <img src="images/movie2.jpg" alt="Avengers Endgame">
+            <div class="showtime-info">
+                <h3>Avengers: Endgame</h3>
+                <p>Action</p>
+                <div class="session-times">
+                    <button type="button">01:00 PM</button>
+                    <button type="button">04:00 PM</button>
+                    <button type="button">08:00 PM</button>
+                </div>
+                <a href="booking.html" class="btn">Book Now</a>
+            </div>
+        </div>
+
+        <!-- Movie 3 -->
+        <div class="showtime-card">
+            <img src="images/movie3.jpg" alt="Interstellar">
+            <div class="showtime-info">
+                <h3>Interstellar</h3>
+                <p>Sci-Fi</p>
+                <div class="session-times">
+                    <button type="button">11:00 AM</button>
+                    <button type="button">03:30 PM</button>
+                    <button type="button">07:30 PM</button>
+                </div>
+                <a href="booking.html" class="btn">Book Now</a>
+            </div>
+        </div>
+
+        <!-- Movie 4 -->
+        <div class="showtime-card">
+            <img src="images/spider-man-no-way-home.jpg" alt="Spider-Man No Way Home">
+            <div class="showtime-info">
+                <h3>Spider-Man: No Way Home</h3>
+                <p>Action</p>
+                <div class="session-times">
+                    <button type="button">12:30 PM</button>
+                    <button type="button">04:30 PM</button>
+                    <button type="button">09:00 PM</button>
+                </div>
+                <a href="booking.html" class="btn">Book Now</a>
+            </div>
+        </div>
+
+        <!-- Movie 5 -->
+        <div class="showtime-card">
+            <img src="images/kung-fu-panda-4.jpg" alt="Kung Fu Panda 4">
+            <div class="showtime-info">
+                <h3>Kung Fu Panda 4</h3>
+                <p>Animation</p>
+                <div class="session-times">
+                    <button type="button">10:00 AM</button>
+                    <button type="button">02:00 PM</button>
+                    <button type="button">06:00 PM</button>
+                </div>
+                <a href="booking.html" class="btn">Book Now</a>
+            </div>
+        </div>
+
+        <!-- Movie 6 -->
+        <div class="showtime-card">
+            <img src="images/gladiator-2.jpg" alt="Gladiator II">
+            <div class="showtime-info">
+                <h3>Gladiator II</h3>
+                <p>Action</p>
+                <div class="session-times">
+                    <button type="button">01:30 PM</button>
+                    <button type="button">05:30 PM</button>
+                    <button type="button">09:30 PM</button>
+                </div>
+                <a href="booking.html" class="btn">Book Now</a>
+            </div>
+        </div>
+
+    </div>
+
+</div>
+
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Gold Cinema. All Rights Reserved.</p>
+    </footer>
+
+
+<script>
+    document.querySelectorAll(".showtime-card").forEach(card => {
+
+        const buttons = card.querySelectorAll(".session-times button");
+        const bookButton = card.querySelector(".btn");
+
+        buttons.forEach(button => {
+
+            button.addEventListener("click", function () {
+
+                buttons.forEach(btn => {
+                    btn.classList.remove("selected");
+                });
+
+                this.classList.add("selected");
+
+            });
+
+        });
+
+        bookButton.addEventListener("click", function(event) {
+
+            event.preventDefault();
+
+            const selectedTime = card.querySelector(
+                ".session-times button.selected"
+            );
+
+            if (!selectedTime) {
+                alert("Please select a showtime first!");
+                return;
+            }
+
+            const movieName = card.querySelector("h3").textContent;
+            const selectedDate = document.getElementById("showDate").value;
+
+            const params = new URLSearchParams();
+
+            params.set("movie", movieName);
+            params.set("time", selectedTime.textContent.trim());
+
+            if (selectedDate) {
+                params.set("date", selectedDate);
+            }
+
+            window.location.href = "booking.html?" + params.toString();
+
+        });
+
+    });
+</script>
+<script src="js/script.js"></script>
+</body>
+</html>

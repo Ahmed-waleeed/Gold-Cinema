@@ -1,0 +1,146 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Membership | Gold Cinema</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <a href="index.html" class="logo">
+            Gold <span>Cinema</span>
+        </a>
+
+        <nav>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="movies.html">Movies</a></li>
+                <li><a href="kids.html">Kids</a></li>
+                <li><a href="coming-soon.html">Coming Soon</a></li>
+                <li><a href="showtimes.html">Showtimes</a></li>
+                <li><a href="booking.html">Booking</a></li>
+                <li><a href="tickets.html">Tickets</a></li>
+                <li><a href="halls.html">Halls</a></li>
+                <li><a href="food.html">Food & Drinks</a></li>
+                <li><a href="membership.html" class="active">Membership</a></li>
+                <li><a href="offers.html">Offers</a></li>
+            </ul>
+        </nav>
+        <button id="themeBtn" class="theme-btn">Light Theme</button>
+    </header>
+
+    <main>
+
+<section class="membership-section">
+    <h1>GOLD CINEMA MEMBERSHIP</h1>
+    <p>Join our membership program and enjoy exclusive benefits.</p>
+
+    <div class="membership-container">
+
+        <div class="membership-card">
+            <h2>Silver</h2>
+            <h3>EGP 100 <span>/ Month</span></h3>
+            <ul>
+                <li>5% Discount on Tickets</li>
+                <li>Special Member Offers</li>
+                <li>Birthday Reward</li>
+            </ul>
+            <button>Join Now</button>
+        </div>
+
+        <div class="membership-card gold">
+            <h2>Gold</h2>
+            <h3>EGP 200 <span>/ Month</span></h3>
+            <ul>
+                <li>15% Discount on Tickets</li>
+                <li>Free Popcorn Every Month</li>
+                <li>Priority Booking</li>
+                <li>Exclusive Offers</li>
+            </ul>
+            <button>Join Now</button>
+        </div>
+
+        <div class="membership-card">
+            <h2>Platinum</h2>
+            <h3>EGP 350 <span>/ Month</span></h3>
+            <ul>
+                <li>25% Discount on Tickets</li>
+                <li>Free VIP Upgrade</li>
+                <li>Free Snacks</li>
+                <li>Priority Booking</li>
+            </ul>
+            <button>Join Now</button>
+        </div>
+
+    </div>
+
+<div class="membership-form" id="membershipForm" style="display: none;">
+
+    <h2>Join Gold Cinema</h2>
+    <p>Selected Plan: <strong id="selectedPlan"></strong></p>
+
+    <form id="joinForm">
+        <input type="text" id="memberName"
+               placeholder="Your Name" required>
+
+        <input type="email" id="memberEmail"
+               placeholder="Your Email" required>
+
+        <input type="tel" id="memberPhone"
+               placeholder="Your Phone Number" required>
+
+        <button type="submit">Confirm Membership</button>
+    </form>
+
+    <p id="membershipMessage"></p>
+
+</div>
+
+</section>
+
+    </main>
+
+<script>
+// Select Membership Plan
+const joinButtons = document.querySelectorAll(".membership-card button");
+
+joinButtons.forEach(button => {
+    button.addEventListener("click", function() {
+
+        const card = this.closest(".membership-card");
+        const planName = card.querySelector("h2").textContent;
+
+        document.getElementById("selectedPlan").textContent = planName;
+
+        const form = document.getElementById("membershipForm");
+
+        form.style.display = "block";
+        form.scrollIntoView({ behavior: "smooth" });
+    });
+});
+
+// Confirm Membership
+document.getElementById("joinForm").addEventListener("submit", function(e) {
+    e.preventDefault();
+
+    const member = {
+        name: document.getElementById("memberName").value,
+        email: document.getElementById("memberEmail").value,
+        phone: document.getElementById("memberPhone").value,
+        plan: document.getElementById("selectedPlan").textContent
+    };
+
+    localStorage.setItem("goldCinemaMember", JSON.stringify(member));
+
+    document.getElementById("membershipMessage").textContent =
+        "Congratulations! Your membership has been registered successfully.";
+
+    this.reset();
+});
+</script>
+<script src="js/script.js"></script>
+</body>
+</html>

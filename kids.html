@@ -1,0 +1,109 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Kids Movies | Gold Cinema</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="kids-page">
+
+    <header>
+        <h1>Gold Cinema</h1>
+
+       
+<nav>
+    <a href="index.html">Home</a>
+    <a href="movies.html">Movies</a>
+    <a href="kids.html">Kids</a>
+    <a href="coming-soon.html">Coming Soon</a>
+    <a href="showtimes.html">Showtimes</a>
+    <a href="booking.html">Booking</a>
+    <a href="tickets.html">Tickets</a>
+    <a href="halls.html">Halls</a>
+    <a href="food.html">Food & Drinks</a>
+    <a href="membership.html">Membership</a>
+    <a href="offers.html">Offers</a>
+</nav>
+<button id="themeBtn" class="theme-btn">Light Theme</button>
+    </header>
+
+    <main>
+
+        <section class="kids-hero">
+            <h2>Welcome to Kids Zone!</h2>
+            <p>
+                Enjoy amazing adventures, fun stories
+                and the best animated movies for kids!
+            </p>
+        </section>
+
+        <section class="kids-movies">
+
+            <h2>Kids Movies</h2>
+<div class="kids-categories">
+    <button class="category-btn active" data-category="all">All Movies</button>
+    <button class="category-btn" data-category="animation">Animation</button>
+    <button class="category-btn" data-category="adventure">Adventure</button>
+    <button class="category-btn" data-category="comedy">Comedy</button>
+    <button class="category-btn" data-category="family">Family</button>
+</div>
+            <div class="movie-container">
+
+                <!-- Toy Story -->
+                <div class="movie-card" data-category="animation adventure">
+                    <img src="images/toy-story.jpg" alt="Toy Story">
+                    <h3>Toy Story</h3>
+                    <p>Adventure | Animation</p>
+                    <a href="booking.html">Book Now</a>
+                </div>
+
+                <!-- Frozen -->
+                <div class="movie-card" data-category="animation family">
+                    <img src="images/frozen.jpg" alt="Frozen">
+                    <h3>Frozen</h3>
+                    <p>Fantasy | Animation</p>
+                    <a href="booking.html">Book Now</a>
+                </div>
+
+                <!-- Minions -->
+                <div class="movie-card" data-category="animation comedy">
+                    <img src="images/minions.jpg" alt="Minions">
+                    <h3>Minions</h3>
+                    <p>Comedy | Animation</p>
+                    <a href="booking.html">Book Now</a>
+                </div>
+
+                <!-- Finding Nemo -->
+              <div class="movie-card" data-category="animation adventure family">
+                    <img src="images/finding-nemo.jpg" alt="Finding Nemo">
+                    <h3>Finding Nemo</h3>
+                    <p>Adventure | Family</p>
+                    <a href="booking.html">Book Now</a>
+                </div>
+
+                <!-- Inside Out -->
+               <div class="movie-card" data-category="animation comedy family">
+                    <img src="images/inside-out.jpg" alt="Inside Out">
+                    <h3>Inside Out</h3>
+                    <p>Comedy | Family</p>
+                    <a href="booking.html">Book Now</a>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 Gold Cinema. All Rights Reserved.</p>
+    </footer>
+<script src="js/script.js"></script>
+</body>
+</html>
